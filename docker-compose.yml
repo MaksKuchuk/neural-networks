@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  tensorboard:
+    build: .
+    ports:
+      - "6006:6006"
+    volumes:
+      - ${LOGS:-./logs}:/logs
